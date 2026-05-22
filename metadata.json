@@ -1,0 +1,6 @@
+{
+  "name": "AgendaZap",
+  "description": "Automação e agendamento de WhatsApp para micro SaaS.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
